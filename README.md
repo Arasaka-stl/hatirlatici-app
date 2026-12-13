@@ -21,6 +21,10 @@
 
 Uygulama internet izni istemez. Tüm veriler yalnızca telefonda tutulur; hiçbir sunucuya gönderilmez.
 
+### İndirme
+
+Son imzalı APK: [apk dalı](../../raw/apk/hatirlatici.apk). Kurulum adımları: [docs/install-tr.md](docs/install-tr.md).
+
 ### Derleme
 
 Gereksinimler: JDK 17 ve Android SDK (compileSdk 35).
@@ -57,6 +61,10 @@ An offline Android reminder app for medication, vitamins, exercise and daily tas
 ### Privacy
 
 The app does not request internet access. All data stays on the phone and is never sent to any server.
+
+### Download
+
+Latest signed APK: [apk branch](../../raw/apk/hatirlatici.apk).
 
 ### Building
 
