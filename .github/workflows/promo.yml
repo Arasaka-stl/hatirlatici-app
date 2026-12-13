@@ -1,0 +1,43 @@
+name: Promo screenshots
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'app/src/test/java/org/hatirlatici/promo/**'
+      - '.github/workflows/promo.yml'
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Render promo screenshots
+        run: ./gradlew --console=plain :app:testDebugUnitTest --tests '*PromoShotsTest*'
+      - name: Failures
+        if: failure()
+        run: find app/build/test-results -name 'TEST-*Promo*.xml' -print0 | xargs -0 grep -h -A30 '<failure' | head -150 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: promo
+          path: app/build/promo
+          if-no-files-found: ignore
+      - name: Publish to the promo-shots branch
+        if: always() && github.repository_owner == 'Arasaka-stl'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          [ -d app/build/promo ] || exit 0
+          cp -r app/build/promo /tmp/promo && cd /tmp/promo
+          git init -q -b promo-shots && git add .
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "promo ${GITHUB_SHA::7}"
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" promo-shots
