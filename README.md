@@ -1,9 +1,12 @@
 # Hatırlatıcı
 
-İlaç, vitamin, spor ve günlük işler için çevrimdışı çalışan bir Android hatırlatma uygulaması.
-*An offline Android reminder app for medication, vitamins, exercise and daily tasks (Turkish and English UI).*
+[Türkçe](#türkçe) · [English](#english)
 
-## Özellikler
+## Türkçe
+
+İlaç, vitamin, spor ve günlük işler için çevrimdışı çalışan bir Android hatırlatma uygulaması.
+
+### Özellikler
 
 - Haftanın günleri, her N günde bir veya tek seferlik tekrar; günde birden çok saat
 - Bildirimde **Yaptım** / **Ertele**, işaretlenmezse yeniden hatırlatma
@@ -14,11 +17,11 @@
 - JSON yedekleme ve geri yükleme
 - Türkçe ve İngilizce arayüz, koyu tema
 
-## Gizlilik
+### Gizlilik
 
 Uygulama internet izni istemez. Tüm veriler yalnızca telefonda tutulur; hiçbir sunucuya gönderilmez.
 
-## Derleme
+### Derleme
 
 Gereksinimler: JDK 17 ve Android SDK (compileSdk 35).
 
@@ -32,6 +35,43 @@ release APK standart debug anahtarıyla imzalanır. Kurulum rehberi: [docs/insta
 
 Minimum Android 8.0 (API 26), hedef Android 15 (API 35). Kotlin, Jetpack Compose, Room, Glance.
 
-## Lisans
+### Lisans
 
 [MIT](LICENSE). Yazı tipleri (Inter, Space Grotesk) SIL Open Font License ile dağıtılır: [docs/fonts](docs/fonts).
+
+## English
+
+An offline Android reminder app for medication, vitamins, exercise and daily tasks. The interface is available in Turkish and English.
+
+### Features
+
+- Repeat on chosen weekdays, every N days or just once; several times per day
+- **Done** / **Snooze** buttons on the notification, with a follow-up reminder if it is not marked done
+- Optional persistent full-screen alarm, per reminder
+- Today screen, history, streak counter, categories and colours
+- Medicine dose, notes and stock count; pause, end date, quiet hours
+- Home-screen widgets
+- JSON backup and restore
+- Turkish and English UI, dark theme
+
+### Privacy
+
+The app does not request internet access. All data stays on the phone and is never sent to any server.
+
+### Building
+
+Requirements: JDK 17 and the Android SDK (compileSdk 35).
+
+```sh
+./gradlew :core:test :app:testDebugUnitTest   # tests
+./gradlew :app:assembleRelease                # APK: app/build/outputs/apk/release/
+```
+
+The signing key is not stored in the repository. Without the `HATIRLATICI_KEYSTORE` and `HATIRLATICI_KEYSTORE_PASSWORD`
+environment variables, the release APK is signed with the standard debug key.
+
+Minimum Android 8.0 (API 26), target Android 15 (API 35). Built with Kotlin, Jetpack Compose, Room and Glance.
+
+### License
+
+[MIT](LICENSE). Fonts (Inter, Space Grotesk) are distributed under the SIL Open Font License: [docs/fonts](docs/fonts).
