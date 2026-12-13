@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hatırlatıcı</string>
+    <string name="template_medication">İlaç</string>
+    <string name="template_vitamin">Vitamin</string>
+    <string name="template_sport">Spor</string>
+    <string name="template_water">Su iç</string>
+    <string name="channel_reminders">Hatırlatmalar</string>
+    <string name="channel_alarm">Israrcı alarm</string>
+    <string name="channel_silent">Sessiz saatler</string>
+    <string name="channel_stock">İlaç ve vitamin stoğu</string>
+    <string name="notif_default_text">Zamanı geldi</string>
+    <string name="action_done">Yaptım</string>
+    <string name="action_undo">Geri al</string>
+    <string name="done_snackbar">%1$s yapıldı</string>
+    <string name="action_snooze">Ertele</string>
+    <string name="stock_warning_title">%1$s azalıyor</string>
+    <string name="tab_today">Bugün</string>
+    <string name="tab_reminders">Hatırlatmalar</string>
+    <string name="tab_history">Geçmiş</string>
+    <string name="settings">Ayarlar</string>
+    <string name="back">Geri</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="delete">Sil</string>
+    <string name="add">Ekle</string>
+    <string name="today_header">Bugün %1$d/%2$d</string>
+    <string name="today_done_label">bugün tamamlandı</string>
+    <string name="today_next">sıradaki %1$s · %2$s</string>
+    <string name="today_empty">Bugün için hatırlatma yok.</string>
+    <string name="status_done">Yapıldı</string>
+    <string name="status_pending">Bekliyor</string>
+    <string name="status_snoozed">Ertelendi</string>
+    <string name="status_missed">Kaçırıldı</string>
+    <string name="status_upcoming">Sırada</string>
+    <string name="permissions_banner">Bazı izinler eksik, hatırlatmalar gecikebilir. Düzeltmek için dokun.</string>
+    <string name="new_from_template">Yeni hatırlatma</string>
+    <string name="template_blank">Boş hatırlatma</string>
+    <string name="template_blank_desc">Her şeyi kendin seç</string>
+    <string name="sheet_title">Ne hatırlatayım?</string>
+    <string name="sheet_subtitle">Hazır bir şablonla başla ya da boş bir hatırlatma oluştur.</string>
+    <string name="template_alarm_suffix">alarm</string>
+    <string name="section_paused">Ara verilenler</string>
+    <string name="section_finished">Bitenler</string>
+    <string name="reminders_empty">Henüz hatırlatma yok. + ile ekle.</string>
+    <string name="every_day">Her gün</string>
+    <string-array name="day_short">
+        <item>Pzt</item><item>Sal</item><item>Çrş</item><item>Prş</item><item>Cum</item><item>Cmt</item><item>Paz</item>
+    </string-array>
+    <string name="edit_title_new">Yeni hatırlatma</string>
+    <string name="edit_title_edit">Hatırlatmayı düzenle</string>
+    <string name="field_title">Başlık</string>
+    <string name="field_category">Kategori</string>
+    <string name="new_category">Yeni kategori</string>
+    <string name="field_category_name">Kategori adı</string>
+    <string name="field_repeat">Tekrar</string>
+    <string name="repeat_daily">Her gün</string>
+    <string name="repeat_weekly">Haftanın günleri</string>
+    <string name="repeat_once">Sadece 1 defa</string>
+    <string name="once">Bir kez</string>
+    <string name="err_once_past">Bu saat geçti. İleri bir saat ya da tarih seç.</string>
+    <string name="field_description">Açıklama</string>
+    <string name="field_date">Tarih</string>
+    <string name="repeat_every_n">X günde bir</string>
+    <string name="field_every_n">Kaç günde bir</string>
+    <string name="field_times">Saatler</string>
+    <string name="add_time">Saat ekle</string>
+    <string name="field_start">Başlangıç</string>
+    <string name="field_end_days">Kaç gün sürsün (boş = sınırsız)</string>
+    <string name="field_persistent">Israrcı alarm (ekrana gelir, susana kadar çalar)</string>
+    <string name="field_dose">Doz (ör. 1 tablet)</string>
+    <string name="field_note">Not (ör. tok karnına)</string>
+    <string name="field_stock">Kutudaki adet</string>
+    <string name="field_units">Her dozda kaç adet</string>
+    <string name="pause">Ara ver</string>
+    <string name="pause_days">Kaç gün ara verilsin</string>
+    <string name="resume">Devam ettir</string>
+    <string name="delete_confirm">Bu hatırlatma ve geçmişi silinecek. Emin misin?</string>
+    <string name="err_title">Başlık boş olamaz.</string>
+    <string name="err_days">En az bir gün seç.</string>
+    <string name="err_times">En az bir saat ekle.</string>
+    <string name="err_every_n">2 veya daha büyük bir sayı gir.</string>
+    <string name="history_pick">Hatırlatma seç</string>
+    <string name="history_streak">Seri: %1$d</string>
+    <string name="history_month_percent">Bu ay: %%%1$d</string>
+    <string name="history_late_done">Bu günü yapıldı olarak işaretle</string>
+    <string name="history_empty">Geçmişini görmek için önce bir hatırlatma ekle.</string>
+    <string name="settings_quiet">Sessiz saatler</string>
+    <string name="settings_quiet_desc">Bu saatlerde alarm çalmaz, sessiz bildirim gelir.</string>
+    <string name="settings_snooze">Erteleme süresi (dk)</string>
+    <string name="settings_remind_every">Tekrar hatırlatma aralığı (dk)</string>
+    <string name="settings_max_reminds">En fazla tekrar sayısı</string>
+    <string name="settings_alarm_max">Alarm en fazla kaç dakika çalsın</string>
+    <string name="settings_stock_days">Stok uyarısı (kalan gün)</string>
+    <string name="settings_backup">Yedekle</string>
+    <string name="settings_restore">Geri yükle</string>
+    <string name="settings_restore_confirm">Mevcut tüm veriler silinip yedekteki veriler yüklenecek. Devam edilsin mi?</string>
+    <string name="settings_battery_guide">Pil ayarı rehberi</string>
+    <string name="settings_permissions">İzinler</string>
+    <string name="backup_ok">Yedek kaydedildi.</string>
+    <string name="restore_ok">Yedek geri yüklendi.</string>
+    <string name="backup_bad_file">Bu dosya okunamadı: geçerli bir Hatırlatıcı yedeği değil.</string>
+    <string name="backup_newer_version">Bu yedek uygulamanın daha yeni bir sürümüyle alınmış.</string>
+    <string name="onboarding_title">Hatırlatmaların kaçmaması için birkaç izin gerekiyor</string>
+    <string name="perm_notifications">Bildirimler</string>
+    <string name="perm_notifications_why">Hatırlatmaları göstermek için.</string>
+    <string name="perm_exact">Tam saatli alarm</string>
+    <string name="perm_exact_why">Hatırlatmanın tam dakikasında gelmesi için.</string>
+    <string name="perm_fullscreen">Tam ekran alarm</string>
+    <string name="perm_fullscreen_why">Israrcı alarmın kilit ekranında açılması için.</string>
+    <string name="perm_overlay">Diğer uygulamaların üzerinde göster</string>
+    <string name="perm_overlay_why">Alarm ekranının telefon açıkken de kendiliğinden açılması için. Listede Hatırlatıcı\'yı bulup izin ver.</string>
+    <string name="perm_battery">Pil optimizasyonu dışında tut</string>
+    <string name="perm_battery_why">Telefon pil tasarrufu yaparken hatırlatmaları durdurmasın diye.</string>
+    <string name="perm_grant">İzin ver</string>
+    <string name="perm_granted">Tamam</string>
+    <string name="honor_title">Honor telefonlar için</string>
+    <string name="honor_steps">Honor telefonlar arka plandaki uygulamaları kapatıp bildirimleri sessize alabiliyor. Şunları bir kez yap:\n\n1. Aşağıdaki \"Uygulama başlatma\" düğmesine bas (açılmazsa: Ayarlar → Pil → Uygulama başlatma). Hatırlatıcı\'da \"Otomatik yönet\"i kapat; açılan pencerede Otomatik başlatma, İkincil başlatma ve Arka planda çalıştırma\'nın üçünü de aç.\n2. \"Bildirim ayarları\" düğmesine bas. Bildirimlere izin ver açık olsun. \"Hatırlatmalar\" ve \"Israrcı alarm\" kategorilerinde Afiş, Kilit ekranı ve Ses açık olsun.\n3. Ayarlar → Bildirimler ve durum çubuğu → \"Bildirimlerde ekranı uyandır\"ı aç.\n4. Ayarlar → Uygulamalar → Hatırlatıcı → İzinler (ya da Diğer izinler): \"Kilit ekranında göster\", \"Arka planda açılır pencere\" veya \"Diğer uygulamaların üzerinde göster\" gibi bir seçenek varsa aç. Alarm ekranının açılması buna bağlı.\n5. Son uygulamalar ekranında Hatırlatıcı\'yı aşağı çekip kilitle.\n6. Sonra aşağıdaki \"Bildirimi dene\" ve \"Alarmı dene\" ile ekranı kilitleyip kontrol et.</string>
+    <string name="open_app_settings">Uygulama ayarlarını aç</string>
+    <string name="honor_open_launch">Uygulama başlatma</string>
+    <string name="honor_open_notifications">Bildirim ayarları</string>
+    <string name="test_title">Deneme hatırlatması</string>
+    <string name="test_text">Bunu görüyorsan ve ses geldiyse ayarlar tamam.</string>
+    <string name="settings_test">Dene</string>
+    <string name="settings_test_desc">10 saniye sonra gelir. Bastıktan sonra ekranı kilitle ve bekle.</string>
+    <string name="settings_test_notification">Bildirimi dene</string>
+    <string name="settings_test_alarm">Alarmı dene</string>
+    <string name="settings_test_scheduled">10 saniye sonra gelecek. Ekranı kilitle.</string>
+    <string name="onboarding_continue">Devam</string>
+    <string name="widget_title">Bugün %1$d/%2$d</string>
+    <string name="widget_empty">Bugün hatırlatma yok</string>
+    <string name="widget_description">Çizelge · sıradaki üç hatırlatma</string>
+    <string name="widget_ring_description">Halka · bugünkü ilerleme</string>
+    <string name="widget_next_description">Sıradaki · tek dokunuşla Yaptım</string>
+    <string name="widget_day_description">Tam gün · günün tamamı</string>
+    <string name="widget_column_description">Sütun · dar, günün listesi</string>
+    <string name="widget_column_small_description">Sütun · dar, sıradaki üç</string>
+    <string name="widget_today">Bugün</string>
+    <string name="widget_next">Sıradaki · %1$s</string>
+    <string name="widget_all_done">Bugün hepsi tamam</string>
+
+    <plurals name="stock_warning_text">
+        <item quantity="one">%1$d adet kaldı, yaklaşık %2$d gün yeter.</item>
+        <item quantity="other">%1$d adet kaldı, yaklaşık %2$d gün yeter.</item>
+    </plurals>
+    <plurals name="reminders_count">
+        <item quantity="one">%1$d hatırlatma</item>
+        <item quantity="other">%1$d hatırlatma</item>
+    </plurals>
+    <plurals name="stock_left">
+        <item quantity="one">Kalan: %1$d adet</item>
+        <item quantity="other">Kalan: %1$d adet</item>
+    </plurals>
+    <plurals name="stock_low_chip">
+        <item quantity="one">Stok az: %1$d gün</item>
+        <item quantity="other">Stok az: %1$d gün</item>
+    </plurals>
+    <plurals name="times_a_day">
+        <item quantity="one">günde %1$d kez</item>
+        <item quantity="other">günde %1$d kez</item>
+    </plurals>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d gün seri</item>
+        <item quantity="other">%1$d gün seri</item>
+    </plurals>
+    <plurals name="every_n_days">
+        <item quantity="one">%1$d günde bir</item>
+        <item quantity="other">%1$d günde bir</item>
+    </plurals>
+
+    <!-- Date patterns (java.time), per language. -->
+    <string name="date_weekday_day_month">EEEE, d MMMM</string>
+    <string name="date_day_month">d MMMM</string>
+    <string name="date_full">d MMMM yyyy</string>
+
+    <string name="category_medication">İlaç</string>
+    <string name="category_vitamin">Vitamin</string>
+    <string name="category_sport">Spor</string>
+    <string name="category_other">Diğer</string>
+
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_system">Telefonun dili</string>
+    <string name="backup_file_name">hatirlatici-yedek-%1$s.json</string>
+
+    <string name="oem_title_honor">Honor telefonlar için</string>
+    <string name="oem_title_xiaomi">Xiaomi, Redmi ve POCO telefonlar için</string>
+    <string name="oem_title_samsung">Samsung telefonlar için</string>
+    <string name="oem_title_oppo">Oppo, Realme ve OnePlus telefonlar için</string>
+    <string name="oem_title_vivo">Vivo ve iQOO telefonlar için</string>
+    <string name="oem_title_other">Telefonun pil ayarları</string>
+    <string name="oem_open_battery">Pil ayarları</string>
+    <string name="oem_open_other_permissions">Diğer izinler</string>
+    <string name="oem_steps_xiaomi">Xiaomi (MIUI / HyperOS) arka plandaki uygulamaları kapatabiliyor. Şunları bir kez yap:\n\n1. \"Uygulama başlatma\" düğmesine bas ve Hatırlatıcı için Otomatik başlatma\'yı aç.\n2. \"Uygulama ayarlarını aç\" → Pil tasarrufu → \"Kısıtlama yok\" seç.\n3. \"Diğer izinler\" düğmesine bas: \"Kilit ekranında göster\" ve \"Arka planda çalışırken açılır pencereler aç\" izinlerini ver. Alarm ekranının açılması buna bağlı.\n4. Son uygulamalar ekranında Hatırlatıcı\'ya basılı tutup kilit simgesine dokun.\n5. Sonra aşağıdaki \"Bildirimi dene\" ve \"Alarmı dene\" ile ekranı kilitleyip kontrol et.</string>
+    <string name="oem_steps_samsung">Samsung, bir süre açılmayan uygulamaları uyutabiliyor. Şunları bir kez yap:\n\n1. \"Uygulama ayarlarını aç\" → Pil → \"Kısıtlanmamış\" seç.\n2. Ayarlar → Pil → Arka plan kullanım sınırları: \"Kullanılmayan uygulamaları uyku moduna al\"ı kapat ya da Hatırlatıcı\'yı \"Hiç uyumayan uygulamalar\" listesine ekle.\n3. \"Bildirim ayarları\"nda Hatırlatıcı\'nın bildirimleri açık olsun.\n4. Sonra aşağıdaki \"Bildirimi dene\" ve \"Alarmı dene\" ile ekranı kilitleyip kontrol et.</string>
+    <string name="oem_steps_oppo">ColorOS / realme UI / OxygenOS arka plandaki uygulamaları kapatabiliyor. Şunları bir kez yap:\n\n1. \"Uygulama başlatma\" düğmesine bas ve Hatırlatıcı için Otomatik başlatma\'yı aç.\n2. \"Uygulama ayarlarını aç\" → Pil kullanımı: \"Arka planda çalışmaya izin ver\" ve \"Ön planda/arka planda başlatmaya izin ver\" açık olsun.\n3. Son uygulamalar ekranında Hatırlatıcı\'yı kilitle.\n4. Sonra aşağıdaki \"Bildirimi dene\" ve \"Alarmı dene\" ile ekranı kilitleyip kontrol et.</string>
+    <string name="oem_steps_vivo">Vivo (Funtouch OS / OriginOS) arka plandaki uygulamaları kapatabiliyor. Şunları bir kez yap:\n\n1. \"Uygulama başlatma\" düğmesine bas ve Hatırlatıcı için Otomatik başlatma\'yı aç.\n2. Ayarlar → Pil → Arka planda yüksek güç tüketimi: Hatırlatıcı\'yı aç.\n3. \"Uygulama ayarlarını aç\" → İzinler: \"Kilit ekranında göster\" ve \"Arka planda açılır pencere\" izinlerini ver.\n4. Sonra aşağıdaki \"Bildirimi dene\" ve \"Alarmı dene\" ile ekranı kilitleyip kontrol et.</string>
+    <string name="oem_steps_other">Bazı telefonlar pil tasarrufu için arka plandaki uygulamaları kapatıyor. Yukarıdaki izinleri verdikten sonra \"Uygulama ayarlarını aç\" → Pil bölümünde Hatırlatıcı için \"Kısıtlama yok\" ya da \"Optimize etme\" seç. Sonra aşağıdaki \"Bildirimi dene\" ve \"Alarmı dene\" ile ekranı kilitleyip kontrol et.</string>
+</resources>
